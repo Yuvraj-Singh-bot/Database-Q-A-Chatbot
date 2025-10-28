@@ -1,0 +1,9 @@
+jupyter
+notebook
+ipykernel
+langchain>=0.1.0
+cohere>=4.0.0 
+streamlit
+pandas
+sqlalchemy
+requests 

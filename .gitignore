@@ -1,0 +1,26 @@
+# Python/Streamlit general
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+*.db-journal
+.env
+.DS_Store
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code workspace
+.vscode/
+
+# Local UNIX/Mac/Windows system files
+*.swp
+Thumbs.db
+
+# Python virtual environment folders
+venv/
+ENV/
+env/
+DATABASE/
